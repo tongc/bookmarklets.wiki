@@ -18,5 +18,5 @@ javascript:(function(){
         document.getElementById("tfrom17").value = "08:30";
         document.getElementById("tfrom18").value = "05:30";
         document.getElementById("tfrom19").value = "08:30";
-        document.getElementById("tfrom20").value = "05:30";
+        document.getElementById("tfrom020").value = "05:30";
 })();
