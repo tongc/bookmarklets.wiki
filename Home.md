@@ -40,4 +40,9 @@ javascript:(function(){
         document.getElementById("tfrom110").focus();
         document.getElementById("tfrom110").value = "17:30";
         document.getElementById("tfrom01").focus();
+        document.getElementById("autofill_button_1").click();
+        document.getElementById("autofill_button_2").click();
+        document.getElementById("autofill_button_3").click();
+        document.getElementById("autofill_button_4").click();
+        document.getElementById("autofill_button_5").click();
 })();
