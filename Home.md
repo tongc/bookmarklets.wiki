@@ -1,5 +1,7 @@
 javascript:(function(){
+        document.getElementById("tfrom01").click();
 	document.getElementById("tfrom01").value = "08:30";
+        document.getElementById("tfrom02").click();
 	document.getElementById("tfrom02").value = "12:30";
 	document.getElementById("tfrom03").value = "08:30";
 	document.getElementById("tfrom04").value = "12:30";
