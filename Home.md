@@ -1,14 +1,19 @@
 javascript:(function(){
         document.getElementById("tfrom01").focus();
 	document.getElementById("tfrom01").value = "08:30";
+        document.getElementById("tfrom01").blur();
         document.getElementById("tfrom02").focus();
 	document.getElementById("tfrom02").value = "12:30";
+        document.getElementById("tfrom02").blur();
         document.getElementById("tfrom03").focus();
 	document.getElementById("tfrom03").value = "08:30";
+        document.getElementById("tfrom03").blur();
         document.getElementById("tfrom04").focus();
 	document.getElementById("tfrom04").value = "12:30";
+        document.getElementById("tfrom04").blur();
         document.getElementById("tfrom05").focus();
 	document.getElementById("tfrom05").value = "08:30";
+        document.getElementById("tfrom05").blur();
         document.getElementById("tfrom06").focus();
 	document.getElementById("tfrom06").value = "12:30";
         document.getElementById("tfrom07").focus();
